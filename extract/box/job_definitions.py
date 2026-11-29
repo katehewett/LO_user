@@ -149,6 +149,9 @@ def get_box(job, Lon, Lat):
     elif job == 'PNW_shelf':
         aa = [-128,-123.5, Lat[0], 50]
         vn_list = 'h,pm,pn,mask_rho,salt,temp,oxygen'
+    elif job == 'habguard_wa':
+        aa = [-125.2, -122.15, 47.0, 49.1]
+        vn_list = 'h,pm,pn,mask_rho,zeta,sustr,svstr,salt,temp,oxygen'
     elif job == 'tester':
         aa = [-125, -124, 47, 49]  
         vn_list = 'h,pm,pn,mask_rho,salt,zeta'
