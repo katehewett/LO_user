@@ -155,6 +155,9 @@ def get_box(job, Lon, Lat):
     elif job == 'stars':
         aa = [-123.3, -122.8, 48.40, 48.81]
         vn_list = 'h,pm,pn,mask_rho,salt,temp,oxygen,phytoplankton,zooplankton'
+    elif job == 'HB_circ':
+        aa = [-125.10, -124.34, 44.64, 43.90]
+        vn_list = 'h,pm,pn,mask_rho,salt,temp,u,v,phytoplankton,zooplankton,SdetritusN,LdetritusN,SdetritusC,LdetritusC,Uwind,Vwind'
     elif job == 'tester':
         aa = [-125, -124, 47, 49]  
         vn_list = 'h,pm,pn,mask_rho,salt,zeta'
