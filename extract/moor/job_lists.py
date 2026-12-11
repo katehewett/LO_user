@@ -643,6 +643,13 @@ def get_sta_dict(job_name):
             'Lummi': (-122.65533, 48.77396)
         }
 
+    # coops hazel point at/near Hazel Point (47.6912 N, 122.7628 W)
+    # Date range: 16 Jun – 25 Aug 2016
+    elif job_name == 'fiona_coops':
+        sta_dict = {
+            'hazelpoint': (122.7628, 47.6912 )
+        }
+
     else:
         print('Unsupported job name!')
         a = dict()
