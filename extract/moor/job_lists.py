@@ -647,7 +647,7 @@ def get_sta_dict(job_name):
     # Date range: 16 Jun – 25 Aug 2016
     elif job_name == 'fiona_coops':
         sta_dict = {
-            'hazelpoint': (122.7628, 47.6912 )
+            'hazelpoint': (-122.7628, 47.6912 )
         }
 
     else:
