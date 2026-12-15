@@ -1,4 +1,4 @@
-name: loenv_klone
+name: loenv
 channels:
   - conda-forge
 dependencies:
